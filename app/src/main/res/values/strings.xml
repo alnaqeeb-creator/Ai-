@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">المحاسب الذكي</string>
+    <string name="app_subtitle">دفترك الشخصي الذكي</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_transactions">المعاملات</string>
+    <string name="nav_debts">الديون</string>
+    <string name="nav_ai">الذكاء</string>
+    <string name="nav_more">المزيد</string>
+    <string name="nav_budgets">الميزانية</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="cd_add_transaction">إضافة عملية مالية</string>
+    <string name="cd_add_debt">إضافة دين</string>
+    <string name="cd_voice_input">إدخال صوتي عربي</string>
+    <string name="cd_send_message">إرسال</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_edit">تعديل</string>
+    <string name="cd_attach_photo">إرفاق صورة أو مستند</string>
+    <string name="cd_hero_bg">خلفية بطاقة الرصيد الرئيسية</string>
+    <string name="cd_ai_emblem">شعار المساعد المالي الذكي</string>
+    <string name="cd_receipt_image">صورة المرفق</string>
+    <string name="cd_fingerprint">فتح ببصمة الإصبع</string>
+</resources>

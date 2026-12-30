@@ -1,0 +1,6 @@
+{
+  "name": "المحاسب الذكي",
+  "description": "تطبيق محاسبة شخصية ذكي لإدارة الديون والمصاريف والإيرادات والميزانيات باللغة العربية مع مساعد ذكاء اصطناعي نصي وصوتي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
